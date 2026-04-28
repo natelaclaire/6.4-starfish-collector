@@ -2,9 +2,15 @@
 
 Based on the Starfish Collector game from chapter 6 of [Java Game Development with LibGDX](http://www.apress.com/9781484233238) by Lee Stemkoski (Apress, 2018), source code available at <https://github.com/Apress/java-game-dev-LibGDX>.
 
-A [libGDX](https://libgdx.com/) project generated with [gdx-liftoff](https://github.com/libgdx/gdx-liftoff).
+Adds:
 
-This project was generated with a template including simple application launchers and an `ApplicationAdapter` extension that draws libGDX logo.
+- Android and HTML support
+- Random object placement
+- WASD
+- Controller support
+- In-game console with some logging and console commands
+- Viewports
+- Gradle project generated with [gdx-liftoff](https://github.com/libgdx/gdx-liftoff)
 
 ## Platforms
 
