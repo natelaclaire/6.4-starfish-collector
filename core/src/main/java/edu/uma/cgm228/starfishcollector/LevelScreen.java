@@ -148,8 +148,6 @@ public class LevelScreen extends BaseScreen
         oceanSurf.setVolume(audioVolume);
         oceanSurf.play();
 
-        console.setCommandExecutor(new LevelCommandExecutor(console, this));
-
         initializeControlArea();
     }
 

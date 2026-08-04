@@ -27,7 +27,6 @@ public abstract class BaseScreen implements Screen, InputProcessor, ControllerLi
     protected Table uiTable;
     protected Stage controlStage;
     protected Table controlTable;
-    protected Console console;
     protected boolean showControlStage;
 
     public BaseScreen()
@@ -45,26 +44,12 @@ public abstract class BaseScreen implements Screen, InputProcessor, ControllerLi
         controlStage.addActor(controlTable);
         showControlStage = false;
 
-        console = new GUIConsole();
-        console.setSizePercent(100, 33);
-        console.setPositionPercent(0, 67);
-        console.setDisplayKeyID(Input.Keys.GRAVE);
-
-
-        InGameLogger logger = new InGameLogger(console);
-        Gdx.app.setApplicationLogger(logger);
-
         initialize();
     }
 
     public abstract void initialize();
 
     public abstract void update(float dt);
-
-    public boolean isConsoleVisible()
-    {
-        return console.isVisible();
-    }
 
     // Gameloop:
     // (1) process input (discrete handled by listener; continuous in update)
@@ -96,8 +81,6 @@ public abstract class BaseScreen implements Screen, InputProcessor, ControllerLi
             controlStage.getViewport().apply();
             controlStage.draw();
         }
-
-        console.draw();
     }
 
     // methods required by Screen interface
